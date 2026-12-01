@@ -22,7 +22,7 @@ export function TopBar() {
           </a>
           <span className="hidden items-center gap-1.5 lg:flex">
             <MapPin className="h-3 w-3" />
-            <span>9 Old Olowora Road, Magodo Isheri Lagos</span>
+            <span>58 Olatilewa Street, Ikate Surulere Lagos</span>
           </span>
         </div>
 
