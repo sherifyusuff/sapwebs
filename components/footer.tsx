@@ -94,13 +94,13 @@ export function Footer() {
                 <Phone className="h-4 w-4 shrink-0" />
                 <span>+234 703 532 1179</span>
               </a>
-              <a href="mailto:sapwebs2025@gmail.com" className="flex items-center gap-2 text-sm text-white/70 transition-colors hover:text-[#87ceeb] sm:gap-3">
+              <a href="mailto:info@sapwebs.com" className="flex items-center gap-2 text-sm text-white/70 transition-colors hover:text-[#87ceeb] sm:gap-3">
                 <Mail className="h-4 w-4 shrink-0" />
-                <span>sapwebs2025@gmail.com</span>
+                <span>info@sapwebs.com</span>
               </a>
               <div className="flex items-center gap-2 text-sm text-white/70 sm:gap-3">
                 <MapPin className="h-4 w-4 shrink-0" />
-                <span>9 Old Olowora Road, Magodo Isheri Lagos</span>
+                <span>58 Olatilewa Street, Ikate Surulere Lagos</span>
               </div>
             </div>
           </div>
